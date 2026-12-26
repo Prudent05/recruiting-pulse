@@ -91,12 +91,12 @@ npm test
 
 ## How I used AI
 
-The problem comes from my own Handshake account. I used AI tools throughout, and I want to be clear about where:
+The problem came from my own Handshake Tracker: 43 applications, all still on "Applied". I decided what to build and why.
 
-- **Claude (Claude Code)** went through Handshake's student screens with me to check which features already exist, suggested the "will I hear back?" direction, and later rebuilt the page to match Handshake's layout. It also restructured the code and tests, and helped me put my reasons into words for the "Why I picked this" section.
-- **ChatGPT** built the first working version and reviewed later versions. Its review caught some data inconsistencies and a flaw in how the "fast employer" filter was calculated, which I then had fixed.
+- **ChatGPT** helped me research online, including Reddit, whether Handshake or anyone else had already built something like this. It also gave me an honest assessment of how feasible the idea was. It built an early version of the prototype, and later reviewed the finished one. I decided which of its suggestions to act on.
+- **Claude** helped me turn the feature I described into a working prototype. It laid out the Handshake-style interface, wrote most of the code and tests, helped me confirm which features Handshake already has, and helped me write this README.
 
-I chose the problem, decided which ideas to keep or drop (including dropping the plain tracker), and checked that the reasoning above matches my own experience. I can explain every product decision in this README.
+I tested every version and made the final call on each feature. I can explain every decision in this README.
 
 ## Disclaimer
 
